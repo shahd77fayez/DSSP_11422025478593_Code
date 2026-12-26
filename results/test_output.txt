@@ -1,0 +1,26 @@
+full copy
+  PASS empty and missing keys
+  PASS updates and old reads
+  PASS branching
+  PASS release
+  PASS random history vs oracle
+delta
+  PASS empty and missing keys
+  PASS updates and old reads
+  PASS branching
+  PASS release
+  PASS random history vs oracle
+delta + checkpoint 16
+  PASS empty and missing keys
+  PASS updates and old reads
+  PASS branching
+  PASS release
+  PASS random history vs oracle
+persistent tree
+  PASS empty and missing keys
+  PASS updates and old reads
+  PASS branching
+  PASS release
+  PASS random history vs oracle
+tree height with 10000 keys: 31
+ALL TESTS PASSED

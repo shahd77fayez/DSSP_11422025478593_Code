@@ -1,0 +1,5 @@
+CPU: Intel(R) Xeon(R) Processor @ 2.10GHz (1 logical)
+RAM: 4.2 GB
+OS: Linux-6.18.44-fc-v5705-x86_64-with-glibc2.39
+Compiler: g++ (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0
+Flags: -std=c++17 -O2
