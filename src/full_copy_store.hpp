@@ -8,7 +8,7 @@ class FullCopyStore : public VersionStore {
 public:
     FullCopyStore() { data_.push_back(std::make_unique<Map>()); }
 
-    Version commit(Version parent, const Changes& changes) override {   // O(N + c)
+    Version commit(Version parent, const Changes& changes) override {   // O(N . c)
         check(parent);
         auto next = std::make_unique<Map>(*data_[parent]);             // copy everything
         for (const auto& [key, value] : changes) (*next)[key] = value; // then change the copy
